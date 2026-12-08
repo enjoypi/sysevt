@@ -9,7 +9,7 @@ public struct Options: Sendable {
     public let bundles: Set<String>
     public let command: [String]
 
-    public static let usage = "用法：sysevt --bundle <bundleID>... -- <命令> [参数...]"
+    public static let usage = "Usage: sysevt --bundle <bundleID>... -- <command> [args...]"
 
     public static func parse(_ args: [String]) throws -> Options {
         var bundles = Set<String>()

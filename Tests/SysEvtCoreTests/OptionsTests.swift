@@ -25,6 +25,6 @@ import Testing
     #expect(throws: OptionsError.unknown("-x")) { try Options.parse(["-x"]) }
 }
 
-@Test func usageIsChinese() {
-    #expect(Options.usage.hasPrefix("用法："))
+@Test func usageStartsWithUsage() {
+    #expect(Options.usage.hasPrefix("Usage: "))
 }
